@@ -2,7 +2,7 @@
 
 Separate CRT and VHS shaders for the Godot Engine, written in Godot's shading language GDShader.
 
-## Why separate shaders for VHS and CRT?
+## Why separate shaders for CRT and VHS?
 
 These shaders were originally created for a project that renders virtual VHS tapes as dedicated scenes. In this project, the tape content runs at 25 frames per second, while the virtual TV (including its OSD) renders at 50 frames per second.
 
