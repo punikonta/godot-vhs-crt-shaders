@@ -56,7 +56,7 @@ Unlike many other CRT shaders, this one does not include a built-in screen curva
 
 ![example screenshot](assets/example.png)
 
-*Note: The effect is much more pronounced in motion than in a still image.*
+*Note: The effect is much more pronounced [in motion](https://www.youtube.com/watch?v=RaBjrnXN_zM) than in a still image.*
 
 ## VHS shader effects
 
